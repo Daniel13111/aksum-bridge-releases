@@ -1,0 +1,25 @@
+﻿AKSUM BRIDGE OS - END USER LICENSE AGREEMENT (OPEN BETA v1.0)
+Copyright (c) 2026 AKSUM. All rights reserved.
+
+IMPORTANT - READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE:
+By checking "I accept the agreement" and installing or running Aksum Bridge OS ("the Software"), you agree to be bound by the terms of this End User License Agreement ("EULA").
+
+1. PERMITTED PERSONAL USE (FREE OPEN BETA)
+AKSUM grants you a limited, non-exclusive, non-transferable, revocable license to install and use the Software free of charge strictly for personal, non-commercial home entertainment use on a Windows PC.
+
+2. STRICT PROHIBITION OF COMMERCIAL & PUBLIC USE (B2B LICENSE REQUIRED)
+Any commercial, institutional, or public use of the Software is strictly prohibited without a separate, valid written commercial license agreement or official commercial license key issued by AKSUM or its creator. Without such written license or commercial key, you may NOT install, run, demonstrate, or use the Software in or for:
+- VR arcades, gaming centers, internet cafes, or entertainment venues;
+- Companies, corporations, studios, or commercial events/exhibitions;
+- Schools, universities, training facilities, or government/municipal organizations;
+- Any service or venue where end-users pay for access, session time, or equipment rental.
+
+Personal content creation, livestreams, and video reviews on platforms such as YouTube, Twitch, or TikTok are permitted and encouraged, provided you do not charge viewers specifically for access to the Software.
+
+To inquire about commercial licensing, contact: contact.aksum@gmail.com
+
+3. RESTRICTIONS ON REVERSE ENGINEERING & DISTRIBUTION
+You may NOT copy, modify, redistribute, rent, lease, sell, sublicense, decompile, disassemble, reverse engineer, or attempt to extract the source code of the Software.
+
+4. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS" AS AN OPEN BETA RELEASE WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL AKSUM OR ITS CREATOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM THE USE OR INABILITY TO USE THE SOFTWARE OR CONNECTED THIRD-PARTY HARDWARE, INCLUDING ANY PHYSICAL DISCOMFORT OR EQUIPMENT WEAR.
